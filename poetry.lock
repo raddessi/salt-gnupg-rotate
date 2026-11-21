@@ -2101,6 +2101,7 @@ description = "Poetry plugin to export the dependencies to various formats"
 optional = false
 python-versions = "<4.0,>=3.9"
 groups = ["dev"]
+markers = "python_version == \"3.9\""
 files = [
     {file = "poetry_plugin_export-1.9.0-py3-none-any.whl", hash = "sha256:e2621dd8c260dd705a8227f076075246a7ff5c697e18ddb90ff68081f47ee642"},
     {file = "poetry_plugin_export-1.9.0.tar.gz", hash = "sha256:6fc8755cfac93c74752f85510b171983e2e47d782d4ab5be4ffc4f6945be7967"},
@@ -2109,6 +2110,24 @@ files = [
 [package.dependencies]
 poetry = ">=2.0.0,<3.0.0"
 poetry-core = ">=1.7.0,<3.0.0"
+
+[[package]]
+name = "poetry-plugin-export"
+version = "1.10.2"
+description = "Poetry plugin to export the dependencies to various formats"
+optional = false
+python-versions = "<4.0,>=3.10"
+groups = ["dev"]
+markers = "python_version >= \"3.10\""
+files = [
+    {file = "poetry_plugin_export-1.10.2-py3-none-any.whl", hash = "sha256:f210c3f3c3155a51b83d37380884766a4f3fa62895adde2f3a11addb665eb5a2"},
+    {file = "poetry_plugin_export-1.10.2.tar.gz", hash = "sha256:36c344f5876e55489b4c1001b6151eccc86eb02ec1d2f21b132cfe190dc736b1"},
+]
+
+[package.dependencies]
+poetry = ">=2.1.0,<3.0.0"
+poetry-core = ">=2.1.0,<3.0.0"
+tomlkit = ">=0.11.4,<1.0.0"
 
 [[package]]
 name = "pre-commit"
